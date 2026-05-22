@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['License Plate Detection - v7 2023-12-05 6-24pm']
+
+roboflow:
+  workspace: objectdetection-6mzdy
+  project: license-plate-recognition-1qrok
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/objectdetection-6mzdy/license-plate-recognition-1qrok/dataset/1
